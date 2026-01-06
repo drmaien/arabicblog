@@ -182,7 +182,7 @@
         // Render markdown content
         function renderMarkdown() {
             const content = document.getElementById('markdown-content');
-            content.innerHTML = marked.parse(content.textContent);
+            content.innerHTML = marked.parse(content.textContent.trim());
 
             // Re-render MathJax after markdown
             if (window.MathJax) {

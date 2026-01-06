@@ -1,4 +1,4 @@
-markdownData = document.getElementById("markdown-content").innerHTML
+markdownData = document.getElementById("markdown-content").textContent.trim();
 
 htmlContent = marked.parse(markdownData);
 
